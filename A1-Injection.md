@@ -34,8 +34,8 @@
 ### URL: http://localhost/mva/article.php
 * **Method:** GET
 * **Parameter:** id
-* **Payload:** '
-* **Related Files:** [article.php](../blob/master/article.php) (40) & [libs/Article.php](../blob/master/libs/Article.php) (24,82)
+* **Payload:** 3'+union+all+select+1,version(),3,4--+ll'
+* **Related Files:** [article.php](../blob/master/article.php) (28,44) & [libs/Article.php](../blob/master/libs/Article.php) (24,82)
 
 ### URL: http://localhost/mva/signup.php
 * **Method:** POST
