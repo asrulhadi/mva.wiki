@@ -3,7 +3,10 @@
 * Structure
 * Database schema
 * Vulnerability
-  * [SQL Injection](SQLi)
-  * [Broken Authentication](BrokenAuth)
-  * [Cross Site Scripting](XSS)
-  * [Insecure Direct Object Reference](IDOR)
+  * [A1 Injection](SQLi)
+  * [A2 Broken Authentication & Session Management](BrokenAuth)
+  * [A3 Cross Site Scripting](XSS)
+  * [A4 Insecure Direct Object Reference](IDOR)
+  * [A5 Security Misconfiguration](A5-SecMic)
+  * A6 Sensitive Data Exposure
+  * A7 Missing Function Level Access Control
