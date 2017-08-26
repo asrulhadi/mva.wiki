@@ -23,8 +23,7 @@
 * **Method:** POST
 * **Parameter:** comment, article_id
 * **Payload:** '
-* **Related File**
-  * [libs/Comment.php](../blob/master/libs/Comment.php) (61)
+* **Related File:** [libs/Comment.php](../blob/master/libs/Comment.php) (61)
 
 ### URL: http://localhost/mva/article.php
 * **Method:** GET
