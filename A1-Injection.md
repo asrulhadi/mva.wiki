@@ -44,7 +44,7 @@
 * **Related File:** [signup](../blob/master/signup.php) (67)
 
 ## File Injection
-### URL: http://localhost/mva/signup.php
+### URL: http://localhost/mva/signup.php [Issue #10](../issues/10)
 * **Method:** POST
 * **Parameter:** avatar
 * **Payload:** webshell
