@@ -5,7 +5,7 @@
 * Vulnerability
   * [A1 Injection](A1-Injection)
   * [A2 Broken Authentication & Session Management](A2-BrokenAuth)
-  * [A3 Cross Site Scripting](A3-XSS)
+  * [A3 Cross Site Scripting](A3-Cross-Site-Scripting-(XSS))
   * [A4 Insecure Direct Object Reference](A4-IDOR)
   * [A5 Security Misconfiguration](A5-SecMic)
   * A6 Sensitive Data Exposure
