@@ -5,7 +5,7 @@
 * **Method:** POST
 * **Parameter:** password, username
 * **Payload:** ' or 1=1--'
-* **Related Files:** [login.php](../blob/master/login.php) (32) & [libs/User.php](../blob/master/libs/User.php) (49)
+* **Related Files:** [login.php](../blob/master/login.php) (32) & [libs/User.php](../blob/master/libs/User.php) (67)
 
 ### URL: http://localhost/mva/post.php
 * **Method:** POST
