@@ -20,16 +20,22 @@
 * **Related File:** [search.php](../blob/master/search.php) (22)
 
 ### URL: http://localhost/mva/comment.php
+* **Method:** GET
+* **Parameter:** article_id
+* **Payload:** 20+union+select+2,3,version(),5,6
+* **Related Files:** [comment.php](../blob/master/comment.php) (37) & [libs/Article.php](../blob/master/libs/Article.php) (84)
+
+### URL: http://localhost/mva/comment.php
 * **Method:** POST
 * **Parameter:** comment, article_id
 * **Payload:** '
-* **Related File:** [libs/Comment.php](../blob/master/libs/Comment.php) (61)
+* **Related Files:** [comment.php](../blob/master/comment.php) (69) & [libs/Comment.php](../blob/master/libs/Comment.php) (61)
 
 ### URL: http://localhost/mva/article.php
 * **Method:** GET
 * **Parameter:** id
 * **Payload:** '
-* **Related File:** [libs/Article.php](../blob/master/libs/Article.php) (92)
+* **Related Files:** [article.php](../blob/master/article.php) (40) & [libs/Article.php](../blob/master/libs/Article.php) (84)
 
 ### URL: http://localhost/mva/signup.php
 * **Method:** POST
