@@ -11,7 +11,7 @@
 * **Method:** POST
 * **Parameter:** title, content, user_id
 * **Payload:** '
-* **Related Files:** [post.php](../blob/master/post.php) (26-28) & [libs/Article.php](../blob/master/libs/Article.php) (92-95)
+* **Related Files:** [post.php](../blob/master/post.php) (26-28) & [libs/Article.php](../blob/master/libs/Article.php) (98-102)
 
 ### URL: http://localhost/mva/search.php
 * **Method:** GET
@@ -23,7 +23,7 @@
 * **Method:** GET
 * **Parameter:** article_id
 * **Payload:** 20+union+select+2,3,version(),5,6
-* **Related Files:** [comment.php](../blob/master/comment.php) (37) & [libs/Article.php](../blob/master/libs/Article.php) (84)
+* **Related Files:** [comment.php](../blob/master/comment.php) (37) & [libs/Article.php](../blob/master/libs/Article.php) (24,82)
 
 ### URL: http://localhost/mva/comment.php
 * **Method:** POST
@@ -35,7 +35,7 @@
 * **Method:** GET
 * **Parameter:** id
 * **Payload:** '
-* **Related Files:** [article.php](../blob/master/article.php) (40) & [libs/Article.php](../blob/master/libs/Article.php) (84)
+* **Related Files:** [article.php](../blob/master/article.php) (40) & [libs/Article.php](../blob/master/libs/Article.php) (24,82)
 
 ### URL: http://localhost/mva/signup.php
 * **Method:** POST
