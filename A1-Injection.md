@@ -17,7 +17,7 @@
 * **Method:** GET
 * **Parameter:** q
 * **Payload:** '
-* **Related File:** [search.php](../blob/master/search.php) (22)
+* **Related File:** [search.php](../blob/master/search.php) (31)
 
 ### URL: http://localhost/mva/comment.php
 * **Method:** GET
