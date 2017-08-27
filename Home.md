@@ -7,6 +7,6 @@
   * [A2 Broken Authentication & Session Management](A2-BrokenAuth)
   * [A3 Cross Site Scripting](A3-Cross-Site-Scripting-(XSS))
   * [A4 Insecure Direct Object Reference](A4-IDOR)
-  * [A5 Security Misconfiguration](A5-SecMic)
+  * [A5 Security Misconfiguration](A5-Security-Misconfiguration)
   * A6 Sensitive Data Exposure
   * A7 Missing Function Level Access Control
